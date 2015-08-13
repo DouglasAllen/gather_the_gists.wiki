@@ -1,6 +1,4 @@
-# Welcome to the Gather_the_gists wiki!
-
-## Modules and Classes
+## Docs.ruby-lang
 [Modules and Classes](http://docs.ruby-lang.org/en/2.2.0/syntax/modules_and_classes_rdoc.html)
 
 [Modules](http://docs.ruby-lang.org/en/2.2.0/syntax/modules_and_classes_rdoc.html#label-Modules)
